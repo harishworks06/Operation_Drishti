@@ -1,0 +1,86 @@
+demand_number,ministry_department,item_name,item_type,is_summary_row,actual_2024_25_rev_cr,actual_2024_25_total_cr,be_2025_26_rev_cr,be_2025_26_total_cr,re_2025_26_rev_cr,re_2025_26_total_cr,be_2026_27_rev_cr,be_2026_27_total_cr,yoy_change_actual_to_be26_cr,be25_to_re25_variance_cr,unit,row_index
+20,Defence Services (Revenue),Gross,gross,True,301120.54,301120.54,318884.68,318884.68,359007.64,359007.64,373255.44,373255.44,72134.9,40122.96,INR Crore,1
+20,Defence Services (Revenue),Recoveries -163.12 ... -163.12 -161.10 ... -161.10 -162.80 ... -162.80 -715.75 ... -715.75 Receipts -9992.91 ... -9992.91 -6991.28 ... -6991.28 -9074.78 ... -9074.78 -7060.71 ... -7060.71 Net,scheme_or_head,True,290964.51,290964.51,311732.3,311732.3,349770.06,349770.06,365478.98,365478.98,74514.47,38037.76,INR Crore,2
+20,Defence Services (Revenue),1.01 Pay and Allowances of the Army,scheme_or_head,False,113801.21,113801.21,113756.24,113756.24,114521.17,114521.17,118167.91,118167.91,4366.7,764.93,INR Crore,3
+20,Defence Services (Revenue),1.02 Pay and Allowances and miscellaneous expenses of Auxiliary Forces,scheme_or_head,False,1969.13,1969.13,3184.84,3184.84,3184.84,3184.84,3273.2,3273.2,1304.07,0.0,INR Crore,4
+20,Defence Services (Revenue),1.03 Pay and Allowances of Civilians,scheme_or_head,False,7023.05,7023.05,8039.74,8039.74,7817.86,7817.86,8075.38,8075.38,1052.33,-221.88,INR Crore,5
+20,Defence Services (Revenue),1.04 Transportation,scheme_or_head,False,5631.78,5631.78,5400.0,5400.0,0.0,0.0,0.0,0.0,-5631.78,-5400.0,INR Crore,6
+20,Defence Services (Revenue),1.05 Military Farms,scheme_or_head,False,-0.13,-0.13,1.15,1.15,1.15,1.15,1.15,1.15,1.28,0.0,INR Crore,7
+20,Defence Services (Revenue),1.06 Ex-Servicemen Contributory Health Scheme,scheme_or_head,False,10914.78,10914.78,8317.0,8317.0,11000.0,11000.0,12100.0,12100.0,1185.22,2683.0,INR Crore,8
+20,Defence Services (Revenue),1.07 Inspection Director General Quality Audit (DGQA),scheme_or_head,False,1193.56,1193.56,1420.0,1420.0,1338.44,1338.44,1370.0,1370.0,176.44,-81.56,INR Crore,9
+20,Defence Services (Revenue),1.08 Stores,scheme_or_head,False,26001.2,26001.2,28654.01,28654.01,0.0,0.0,0.0,0.0,-26001.2,-28654.01,INR Crore,10
+20,Defence Services (Revenue),1.09 Works,scheme_or_head,False,11887.59,11887.59,12488.9,12488.9,0.0,0.0,0.0,0.0,-11887.59,-12488.9,INR Crore,11
+20,Defence Services (Revenue),1.10 Rashtriya Rifles,scheme_or_head,False,9729.94,9729.94,11290.0,11290.0,10599.42,10599.42,12052.59,12052.59,2322.65,-690.58,INR Crore,12
+20,Defence Services (Revenue),1.11 National Cadet Corps,scheme_or_head,False,2617.57,2617.57,2900.0,2900.0,3000.21,3000.21,3037.11,3037.11,419.54,100.21,INR Crore,13
+20,Defence Services (Revenue),1.12 Agnipath Scheme,scheme_or_head,False,6216.74,6216.74,9414.22,9414.22,9697.22,9697.22,15173.68,15173.68,8956.94,283.0,INR Crore,14
+20,Defence Services (Revenue),1.13 Other Expenditure,scheme_or_head,False,6580.0,6580.0,7166.18,7166.18,7666.16,7666.16,7456.1,7456.1,876.1,499.98,INR Crore,15
+20,Defence Services (Revenue),1.14 Less Revenue Receipts,scheme_or_head,False,-5538.36,-5538.36,-4510.78,-4510.78,-5338.9,-5338.9,-4580.21,-4580.21,958.15,-828.12,INR Crore,16
+20,Defence Services (Revenue),1.15 Deduct Recoveries of Over Payment,scheme_or_head,True,-2.3,-2.3,-1.5,-1.5,-1.7,-1.7,-554.65,-554.65,-552.35,-0.2,INR Crore,17
+20,Defence Services (Revenue),1.17 Recoveries,scheme_or_head,True,0.0,0.0,0.0,0.0,-40.35,-40.35,-40.35,-40.35,-40.35,-40.35,INR Crore,18
+20,Defence Services (Revenue),Net,net,False,198025.76,198025.76,207520.0,207520.0,163445.52,163445.52,175531.91,175531.91,-22493.85,-44074.48,INR Crore,19
+20,Defence Services (Revenue),2.01 Pay and Allowances of the Navy,scheme_or_head,False,9313.73,9313.73,10975.97,10975.97,9261.3,9261.3,9662.5,9662.5,348.77,-1714.67,INR Crore,20
+20,Defence Services (Revenue),2.02 Pay and Allowances of Civilians,scheme_or_head,False,3238.94,3238.94,3779.55,3779.55,3650.0,3650.0,3797.0,3797.0,558.06,-129.55,INR Crore,21
+20,Defence Services (Revenue),2.03 Transportaton,scheme_or_head,False,1128.14,1128.14,1307.19,1307.19,0.0,0.0,0.0,0.0,-1128.14,-1307.19,INR Crore,22
+20,Defence Services (Revenue),2.04 Repairs and Refits,scheme_or_head,False,2546.86,2546.86,2725.87,2725.87,0.0,0.0,0.0,0.0,-2546.86,-2725.87,INR Crore,23
+20,Defence Services (Revenue),2.05 Stores,scheme_or_head,False,9815.08,9815.08,11248.21,11248.21,0.0,0.0,0.0,0.0,-9815.08,-11248.21,INR Crore,24
+20,Defence Services (Revenue),2.06 Works,scheme_or_head,False,2279.7,2279.7,2190.9,2190.9,0.0,0.0,0.0,0.0,-2279.7,-2190.9,INR Crore,25
+20,Defence Services (Revenue),2.07 Joint Staff,scheme_or_head,False,3597.82,3597.82,4000.0,4000.0,4150.0,4150.0,4100.0,4100.0,502.18,150.0,INR Crore,26
+20,Defence Services (Revenue),2.08 Agnipath Scheme,scheme_or_head,False,544.65,544.65,772.29,772.29,838.7,838.7,1150.5,1150.5,605.85,66.41,INR Crore,27
+20,Defence Services (Revenue),2.09 Other Expenditure,scheme_or_head,False,1710.15,1710.15,2019.82,2019.82,2049.85,2049.85,2202.0,2202.0,491.85,30.03,INR Crore,28
+20,Defence Services (Revenue),2.10 Less Revenue Receipts,scheme_or_head,False,-1439.84,-1439.84,-870.0,-870.0,-1400.0,-1400.0,-870.0,-870.0,569.84,-530.0,INR Crore,29
+20,Defence Services (Revenue),Net,net,False,32735.23,32735.23,38149.8,38149.8,18549.85,18549.85,20042.0,20042.0,-12693.23,-19599.95,INR Crore,30
+20,Defence Services (Revenue),3.01 Pay and Allowances of the Air Force,scheme_or_head,False,20196.29,20196.29,21017.03,21017.03,20453.22,20453.22,20536.83,20536.83,340.54,-563.81,INR Crore,31
+20,Defence Services (Revenue),3.02 Pay and Allowances of Civilians,scheme_or_head,False,1936.51,1936.51,1670.0,1670.0,2072.7,2072.7,2231.2,2231.2,294.69,402.7,INR Crore,32
+20,Defence Services (Revenue),3.03 Transportation,scheme_or_head,False,1171.39,1171.39,1220.0,1220.0,0.0,0.0,0.0,0.0,-1171.39,-1220.0,INR Crore,33
+20,Defence Services (Revenue),3.04 Stores,scheme_or_head,False,22950.05,22950.05,25000.0,25000.0,0.0,0.0,0.0,0.0,-22950.05,-25000.0,INR Crore,34
+20,Defence Services (Revenue),3.05 Works,scheme_or_head,False,3474.0,3474.0,3859.97,3859.97,0.0,0.0,0.0,0.0,-3474.0,-3859.97,INR Crore,35
+20,Defence Services (Revenue),3.06 Agnipath Scheme,scheme_or_head,False,698.36,698.36,853.0,853.0,931.0,931.0,1072.0,1072.0,373.64,78.0,INR Crore,36
+20,Defence Services (Revenue),3.07 Special Projects,scheme_or_head,False,0.16,0.16,1.0,1.0,1.0,1.0,1.0,1.0,0.84,0.0,INR Crore,37
+20,Defence Services (Revenue),3.08 Other Expenditure,scheme_or_head,False,1310.08,1310.08,1379.0,1379.0,1729.0,1729.0,1900.0,1900.0,589.92,350.0,INR Crore,38
+20,Defence Services (Revenue),3.09 Less Revenue Receipts,scheme_or_head,False,-2405.18,-2405.18,-1300.0,-1300.0,-2025.38,-2025.38,-1300.0,-1300.0,1105.18,-725.38,INR Crore,39
+20,Defence Services (Revenue),Net,net,False,49331.66,49331.66,53700.0,53700.0,23161.54,23161.54,24441.03,24441.03,-24890.63,-30538.46,INR Crore,40
+20,Defence Services (Revenue),4.01 Direction and Administration,scheme_or_head,False,415.07,415.07,480.0,480.0,502.9,502.9,450.5,450.5,35.43,22.9,INR Crore,41
+20,Defence Services (Revenue),4.02 Less Revenue Receipts,scheme_or_head,False,-240.04,-240.04,-10.5,-10.5,-10.5,-10.5,-10.5,-10.5,229.54,0.0,INR Crore,42
+20,Defence Services (Revenue),Net,net,False,175.03,175.03,469.5,469.5,492.4,492.4,440.0,440.0,264.97,22.9,INR Crore,43
+20,Defence Services (Revenue),5.01 Training,scheme_or_head,False,27.03,27.03,25.0,25.0,28.0,28.0,28.0,28.0,0.97,3.0,INR Crore,44
+20,Defence Services (Revenue),5.02 Research /Research Development,scheme_or_head,False,928.47,928.47,1100.0,1100.0,950.0,950.0,981.0,981.0,52.53,-150.0,INR Crore,45
+20,Defence Services (Revenue),5.03 Pay and Allowances of Service Personnel,scheme_or_head,False,733.31,733.31,747.0,747.0,747.0,747.0,775.0,775.0,41.69,0.0,INR Crore,46
+20,Defence Services (Revenue),5.04 Pay and Allowances of Civilians,scheme_or_head,False,4172.25,4172.25,4596.0,4596.0,4356.0,4356.0,4525.0,4525.0,352.75,-240.0,INR Crore,47
+20,Defence Services (Revenue),5.05 Transportation,scheme_or_head,False,197.58,197.58,220.0,220.0,0.0,0.0,0.0,0.0,-197.58,-220.0,INR Crore,48
+20,Defence Services (Revenue),5.06 Stores,scheme_or_head,False,2871.92,2871.92,3198.5,3198.5,0.0,0.0,0.0,0.0,-2871.92,-3198.5,INR Crore,49
+20,Defence Services (Revenue),5.07 Works,scheme_or_head,False,1393.21,1393.21,1556.5,1556.5,0.0,0.0,0.0,0.0,-1393.21,-1556.5,INR Crore,50
+20,Defence Services (Revenue),5.08 Other Expenditure,scheme_or_head,False,742.55,742.55,750.0,750.0,760.45,760.45,800.0,800.0,57.45,10.45,INR Crore,51
+20,Defence Services (Revenue),5.09 Less Revenue Receipts,scheme_or_head,False,-369.49,-369.49,-300.0,-300.0,-300.0,-300.0,-300.0,-300.0,69.49,0.0,INR Crore,52
+20,Defence Services (Revenue),Net,net,False,10696.83,10696.83,11893.0,11893.0,6541.45,6541.45,6809.0,6809.0,-3887.83,-5351.55,INR Crore,53
+20,Defence Services (Revenue),Total-Establishment Expenditure of the Centre,total,False,290964.51,290964.51,311732.3,311732.3,212190.76,212190.76,227263.94,227263.94,-63700.57,-99541.54,INR Crore,54
+20,Defence Services (Revenue),6.01 Transportation,scheme_or_head,False,0.0,0.0,0.0,0.0,5662.32,5662.32,5738.0,5738.0,5738.0,5662.32,INR Crore,55
+20,Defence Services (Revenue),6.02 Stores,scheme_or_head,False,0.0,0.0,0.0,0.0,30965.6,30965.6,29115.58,29115.58,29115.58,30965.6,INR Crore,56
+20,Defence Services (Revenue),6.03 Works,scheme_or_head,False,0.0,0.0,0.0,0.0,13415.13,13415.13,13205.21,13205.21,13205.21,13415.13,INR Crore,57
+20,Defence Services (Revenue),6.04 Spectrum Charges,scheme_or_head,False,0.0,0.0,0.0,0.0,17469.13,17469.13,19769.03,19769.03,19769.03,17469.13,INR Crore,58
+20,Defence Services (Revenue),6.05 Recoveries,scheme_or_head,True,0.0,0.0,0.0,0.0,-120.75,-120.75,-120.75,-120.75,-120.75,-120.75,INR Crore,59
+20,Defence Services (Revenue),Net,net,False,0.0,0.0,0.0,0.0,67391.43,67391.43,67707.07,67707.07,67707.07,67391.43,INR Crore,60
+20,Defence Services (Revenue),7.01 Transportation,scheme_or_head,False,0.0,0.0,0.0,0.0,1101.0,1101.0,1002.54,1002.54,1002.54,1101.0,INR Crore,61
+20,Defence Services (Revenue),7.02 Repairs and Refits,scheme_or_head,False,0.0,0.0,0.0,0.0,2916.0,2916.0,3000.0,3000.0,3000.0,2916.0,INR Crore,62
+20,Defence Services (Revenue),7.03 Stores,scheme_or_head,False,0.0,0.0,0.0,0.0,10487.18,10487.18,11514.01,11514.01,11514.01,10487.18,INR Crore,63
+20,Defence Services (Revenue),7.04 Works,scheme_or_head,False,0.0,0.0,0.0,0.0,2222.25,2222.25,2205.02,2205.02,2205.02,2222.25,INR Crore,64
+20,Defence Services (Revenue),7.05 Spectrum Charges,scheme_or_head,False,0.0,0.0,0.0,0.0,8661.43,8661.43,9036.43,9036.43,9036.43,8661.43,INR Crore,65
+20,Defence Services (Revenue),Total- Navy.,total,False,0.0,0.0,0.0,0.0,25387.86,25387.86,26758.0,26758.0,26758.0,25387.86,INR Crore,66
+20,Defence Services (Revenue),8.01 Transportation,scheme_or_head,False,0.0,0.0,0.0,0.0,1265.0,1265.0,1300.0,1300.0,1300.0,1265.0,INR Crore,67
+20,Defence Services (Revenue),8.02 Stores,scheme_or_head,False,0.0,0.0,0.0,0.0,24735.53,24735.53,25154.46,25154.46,25154.46,24735.53,INR Crore,68
+20,Defence Services (Revenue),8.03 Works,scheme_or_head,False,0.0,0.0,0.0,0.0,3937.93,3937.93,3859.97,3859.97,3859.97,3937.93,INR Crore,69
+20,Defence Services (Revenue),8.04 Spectrum Charges,scheme_or_head,False,0.0,0.0,0.0,0.0,10000.0,10000.0,8394.54,8394.54,8394.54,10000.0,INR Crore,70
+20,Defence Services (Revenue),Total- Air Force.,total,False,0.0,0.0,0.0,0.0,39938.46,39938.46,38708.97,38708.97,38708.97,39938.46,INR Crore,71
+20,Defence Services (Revenue),9.01 Transportation,scheme_or_head,False,0.0,0.0,0.0,0.0,220.0,220.0,225.0,225.0,225.0,220.0,INR Crore,72
+20,Defence Services (Revenue),9.02 Stores,scheme_or_head,False,0.0,0.0,0.0,0.0,3198.5,3198.5,3205.25,3205.25,3205.25,3198.5,INR Crore,73
+20,Defence Services (Revenue),9.03 Works,scheme_or_head,False,0.0,0.0,0.0,0.0,1443.05,1443.05,1610.75,1610.75,1610.75,1443.05,INR Crore,74
+20,Defence Services (Revenue),Total- Research and Development.,total,False,0.0,0.0,0.0,0.0,4861.55,4861.55,5041.0,5041.0,5041.0,4861.55,INR Crore,75
+20,Defence Services (Revenue),Total-Others,total,False,0.0,0.0,0.0,0.0,137579.3,137579.3,138215.04,138215.04,138215.04,137579.3,INR Crore,76
+20,Defence Services (Revenue),Total-Other Central Sector Expenditure,total,False,0.0,0.0,0.0,0.0,137579.3,137579.3,138215.04,138215.04,138215.04,137579.3,INR Crore,77
+20,Defence Services (Revenue),Grand Total,total,False,290964.51,290964.51,311732.3,311732.3,349770.06,349770.06,365478.98,365478.98,74514.47,38037.76,INR Crore,78
+20,Defence Services (Revenue),1. Defence Services - Army,scheme_or_head,False,198025.76,198025.76,207520.0,207520.0,230836.95,230836.95,243238.98,243238.98,45213.22,23316.95,INR Crore,79
+20,Defence Services (Revenue),2. Defence Services - Navy,scheme_or_head,False,32735.23,32735.23,38149.8,38149.8,43937.71,43937.71,46800.0,46800.0,14064.77,5787.91,INR Crore,80
+20,Defence Services (Revenue),3. Defence Services - Air Force,scheme_or_head,False,49331.66,49331.66,53700.0,53700.0,63100.0,63100.0,63150.0,63150.0,13818.34,9400.0,INR Crore,81
+20,Defence Services (Revenue),4. Defence Services- Coordination & Services (Directorate of Ordnance),scheme_or_head,False,175.03,175.03,469.5,469.5,492.4,492.4,440.0,440.0,264.97,22.9,INR Crore,82
+20,Defence Services (Revenue),5. Defence Services - Research and Development,scheme_or_head,False,10696.83,10696.83,11893.0,11893.0,11403.0,11403.0,11850.0,11850.0,1153.17,-490.0,INR Crore,83
+20,Defence Services (Revenue),Total-General Services,total,False,290964.51,290964.51,311732.3,311732.3,349770.06,349770.06,365478.98,365478.98,74514.47,38037.76,INR Crore,84
+20,Defence Services (Revenue),Grand Total,total,False,290964.51,290964.51,311732.3,311732.3,349770.06,349770.06,365478.98,365478.98,74514.47,38037.76,INR Crore,85
