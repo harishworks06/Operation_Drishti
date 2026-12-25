@@ -2,7 +2,7 @@
 
 An end-to-end data analytics portfolio project analyzing India's **Union Budget 2026–27 (Defence Services Revenue)** alongside **SIPRI Arms Transfers (2015–2025)** to evaluate spending priorities, major defence suppliers, and weapon category trends.
 
-![Operation Drishti Dashboard](docs/dashboard_preview.png)
+![Operation Drishti Dashboard](docs/dashboard_preview.png?v=2)
 
 ## Tech Stack
 - **Database:** PostgreSQL 16 (with analytical SQL Views)
